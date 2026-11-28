@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>成长必由之路</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- 顶部导航 -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon">🌱</span>
+        <div>
+          <h1>成长必由之路</h1>
+          <p class="subtitle">记录朵朵与瑞瑞的每一步</p>
+        </div>
+      </div>
+      <nav class="main-nav">
+        <a href="#gallery" class="nav-link">作品展示</a>
+        <a href="#about" class="nav-link">关于我们</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 英雄区 -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="children-tabs">
+        <button class="tab-btn active" data-filter="all">全部作品</button>
+        <button class="tab-btn duoduo" data-filter="duoduo">🌸 朵朵</button>
+        <button class="tab-btn ruirui" data-filter="ruirui">⭐ 瑞瑞</button>
+      </div>
+      <div class="type-tabs">
+        <button class="type-btn active" data-type="all">所有类型</button>
+        <button class="type-btn" data-type="painting">🎨 绘画</button>
+        <button class="type-btn" data-type="essay">✏️ 作文</button>
+        <button class="type-btn" data-type="photo">📸 照片</button>
+        <button class="type-btn" data-type="other">🌟 其他</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作品区 -->
+  <main class="gallery-section" id="gallery">
+    <div class="gallery-grid" id="galleryGrid">
+
+      <!-- ===== 示例作品：请按此格式添加新作品 ===== -->
+
+      <!-- 朵朵 绘画 -->
+      <div class="card" data-child="duoduo" data-type="painting">
+        <div class="card-img-wrap">
+          <img src="images/duoduo/painting1.jpg" alt="朵朵的画" onerror="this.parentElement.classList.add('no-img')" />
+          <div class="img-placeholder">🎨</div>
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="tag duoduo">朵朵</span>
+            <span class="tag type-tag">绘画</span>
+            <span class="date">2026年11月</span>
+          </div>
+          <h3 class="card-title">小猫咪</h3>
+          <p class="card-desc">朵朵用蜡笔画的一只可爱的橘猫，第一次尝试画毛发质感。</p>
+        </div>
+      </div>
+
+      <!-- 瑞瑞 作文 -->
+      <div class="card essay-card" data-child="ruirui" data-type="essay">
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="tag ruirui">瑞瑞</span>
+            <span class="tag type-tag">作文</span>
+            <span class="date">2026年10月</span>
+          </div>
+          <h3 class="card-title">《我的秋天》</h3>
+          <div class="essay-preview">
+            <p>秋天来了，树叶变成了金色。放学路上，我和妈妈一起捡了好多落叶，回家做成了书签……</p>
+          </div>
+          <button class="read-btn" onclick="openEssay(this)">阅读全文 →</button>
+          <div class="essay-full" style="display:none;">
+            <p>秋天来了，树叶变成了金色。放学路上，我和妈妈一起捡了好多落叶，回家做成了书签。</p>
+            <p>我最喜欢秋天的傍晚，太阳红红的，风轻轻的，小区里的银杏树把地上铺满了黄地毯。</p>
+            <p>妈妈说，每片叶子都经历了一个夏天才变得这么美。我想，我长大也要像叶子一样，努力一整年，然后骄傲地飞翔。</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 朵朵 照片 -->
+      <div class="card" data-child="duoduo" data-type="photo">
+        <div class="card-img-wrap">
+          <img src="images/duoduo/photo1.jpg" alt="朵朵的照片" onerror="this.parentElement.classList.add('no-img')" />
+          <div class="img-placeholder">📸</div>
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="tag duoduo">朵朵</span>
+            <span class="tag type-tag">照片</span>
+            <span class="date">2026年9月</span>
+          </div>
+          <h3 class="card-title">第一天上学</h3>
+          <p class="card-desc">背上新书包，迈出人生第一步，笑得那么灿烂。</p>
+        </div>
+      </div>
+
+      <!-- 瑞瑞 绘画 -->
+      <div class="card" data-child="ruirui" data-type="painting">
+        <div class="card-img-wrap">
+          <img src="images/ruirui/painting1.jpg" alt="瑞瑞的画" onerror="this.parentElement.classList.add('no-img')" />
+          <div class="img-placeholder">🎨</div>
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="tag ruirui">瑞瑞</span>
+            <span class="tag type-tag">绘画</span>
+            <span class="date">2026年11月</span>
+          </div>
+          <h3 class="card-title">恐龙世界</h3>
+          <p class="card-desc">瑞瑞最爱恐龙，一口气画了五只，每只都有名字。</p>
+        </div>
+      </div>
+
+      <!-- 朵朵 作文 -->
+      <div class="card essay-card" data-child="duoduo" data-type="essay">
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="tag duoduo">朵朵</span>
+            <span class="tag type-tag">作文</span>
+            <span class="date">2026年9月</span>
+          </div>
+          <h3 class="card-title">《我的家》</h3>
+          <div class="essay-preview">
+            <p>我家有爸爸、妈妈和我，还有一只叫团子的猫。我们家不大，但是每天都很快乐……</p>
+          </div>
+          <button class="read-btn" onclick="openEssay(this)">阅读全文 →</button>
+          <div class="essay-full" style="display:none;">
+            <p>我家有爸爸、妈妈和我，还有一只叫团子的猫。我们家不大，但是每天都很快乐。</p>
+            <p>爸爸喜欢做饭，每个周末都会做一桌好菜。妈妈喜欢看书，书架上摆满了各种各样的书。</p>
+            <p>我最喜欢晚上全家坐在一起，爸爸讲故事，团子趴在我腿上打呼噜。这就是我的家，我最爱的地方。</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 瑞瑞 其他 -->
+      <div class="card" data-child="ruirui" data-type="other">
+        <div class="card-img-wrap">
+          <img src="images/ruirui/other1.jpg" alt="瑞瑞的作品" onerror="this.parentElement.classList.add('no-img')" />
+          <div class="img-placeholder">🌟</div>
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="tag ruirui">瑞瑞</span>
+            <span class="tag type-tag">手工</span>
+            <span class="date">2026年10月</span>
+          </div>
+          <h3 class="card-title">纸折青蛙</h3>
+          <p class="card-desc">幼儿园手工课，瑞瑞自己折的，还会跳！</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- 空状态 -->
+    <div class="empty-state" id="emptyState" style="display:none;">
+      <span>🔍</span>
+      <p>暂无相关作品</p>
+    </div>
+  </main>
+
+  <!-- 关于页 -->
+  <section class="about-section" id="about">
+    <div class="about-inner">
+      <h2>关于这个网站</h2>
+      <p>这里是朵朵和瑞瑞的专属成长空间。<br/>每一幅画、每一篇作文、每一张照片，都是他们成长路上留下的足迹。</p>
+      <div class="children-cards">
+        <div class="child-card duoduo-card">
+          <div class="child-emoji">🌸</div>
+          <h3>朵朵</h3>
+          <p>喜欢画画、唱歌，最爱橘猫和向日葵。</p>
+        </div>
+        <div class="child-card ruirui-card">
+          <div class="child-emoji">⭐</div>
+          <h3>瑞瑞</h3>
+          <p>恐龙小专家，折纸达人，每天有问不完的问题。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <p>🌱 成长必由之路 · 用爱记录每一天</p>
+  </footer>
+
+  <!-- 图片灯箱 -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <span class="lightbox-close">✕</span>
+    <img id="lightboxImg" src="" alt="" />
+    <p id="lightboxCaption"></p>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
